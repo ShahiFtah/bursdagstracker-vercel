@@ -198,3 +198,13 @@ Applikasjonen er bygget med fokus på tilgjengelighet:
 Laget av **Shahi Ftah**
 - GitHub: [@ShahiFtah](https://github.com/ShahiFtah)
 - Nettside: [shahiftah.me](https://shahiftah.me)
+
+---
+
+## 🔐 Oppsett av nøkler (Vercel → Settings → Environments → Production → Environment Variables)
+
+| Navn | Hvor du finner den |
+|------|--------------------|
+| `SUPABASE_SERVICE_ROLE_KEY` | Supabase → Project Settings → API Keys → **Secret key** (`sb_secret_…`) |
+| `RESEND_API_KEY` | Resend → API Keys → Create API Key |
+| `CRON_SECRET` | Lang tilfeldig tekst. Vercel Cron sender den automatisk |
